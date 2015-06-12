@@ -12,5 +12,5 @@ Pontos Chave:
 
 Sobre:
 * Discussão sobre o OpenNebula com os criadores - http://ieeexplore.ieee.org/xpls/icp.jsp?arnumber=5731584 
-
+* Overview sobre o OpenNebula - http://www.sparkmycloud.com/hybrid-cloud/opennebula/opennebula-datacenter-virtualization.html
 
