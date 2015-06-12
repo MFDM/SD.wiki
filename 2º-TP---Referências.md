@@ -10,4 +10,7 @@ Pontos Chave:
 * Pontos Chave do OpenNebula - http://opennebula.org/about/key-features/
 * Flexibilidade e Interoperabilidade de Sistemas Operativos Cloud - http://opennebula.org/a-flexible-and-interoperable-cloud-operating-system/
 
+Sobre:
+* Discussão sobre o OpenNebula com os criadores - http://ieeexplore.ieee.org/xpls/icp.jsp?arnumber=5731584 
+
 
