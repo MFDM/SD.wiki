@@ -1,0 +1,13 @@
+Pretende-se  uma  síntese  das  características  da  plataforma OpenNebula, focadas na desenvolvimento de aplicações distribuídas de larga escala.
+
+Referências encontradas até agora, organizadas por categorias:
+
+Introdução:
+* Sobre o OpenNebula - http://opennebula.org/about/project/
+* Sobre a tecnologia - http://opennebula.org/about/technology/ 
+
+Pontos Chave:
+* Pontos Chave do OpenNebula - http://opennebula.org/about/key-features/
+* Flexibilidade e Interoperabilidade de Sistemas Operativos Cloud - http://opennebula.org/a-flexible-and-interoperable-cloud-operating-system/
+
+
